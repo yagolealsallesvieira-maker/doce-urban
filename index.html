@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Doce Urban · Confeitaria artesanal</title>
+<meta name="claude:search" content="Site de uma confeitaria artesanal chamada Doce Urban. Navegue pelo cardápio de bolos no pote, trufas e sobremesas, monte um carrinho de encomendas e envie o pedido pelo WhatsApp. Visual editorial em creme, rosa e vermelho, inspirado em pâtisseries boutique.">
+<meta name="description" content="Doce Urban: confeitaria artesanal. Bolos no pote, trufas, docinhos e sobremesas. Encomende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#topo">Doce Urban</a>
+<button class="menu-btn" id="mb" aria-label="Abrir menu" aria-expanded="false">☰</button>
+<nav id="nav"><a href="#produtos">Cardápio</a><a href="#sobre">Sobre</a><a href="#encomendas">Encomendas</a><a href="#contato">Contato</a><a class="cart-btn" href="#encomendas">Pedido (<span id="cc">0</span>)</a></nav>
+</div></header>
+
+<main id="topo">
+<div class="wrap hero">
+<div class="rv"><span class="eyebrow">Confeitaria artesanal</span>
+<h1>Pequenos momentos, <em>grandes sabores.</em></h1>
+<p>Bolos no pote, trufas e sobremesas feitas à mão, com ingredientes escolhidos e muito cuidado em cada detalhe.</p>
+<a class="btn" href="#produtos">Conheça nossos produtos</a></div>
+<div class="ph rv" style="--c:#b3122a" role="img" aria-label="Imagem provisória de sobremesa"><svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice"><circle cx="50" cy="60" r="34" fill="#f7c6d0"/><circle cx="50" cy="60" r="22" fill="#8a1230"/><circle cx="50" cy="36" r="6" fill="#fff4e6"/></svg><small>Imagem provisória · trocar pela foto oficial</small></div>
+</div>
+
+<div class="band"><span class="eyebrow" style="color:#f7c6d0">Nosso jeito</span><h2 style="margin-top:10px">Feito com calma, <em>servido com carinho</em></h2><p>Cada receita nasce do equilíbrio entre textura, sabor e apresentação.</p></div>
+
+<section id="produtos"><div class="wrap">
+<span class="eyebrow">(+) Cardápio</span>
+<h2>Nossos <em>doces</em></h2>
+<div class="tools"><input id="q" type="search" placeholder="Buscar produto…" aria-label="Buscar produto"><div id="chips" style="display:flex;gap:8px;flex-wrap:wrap"></div></div>
+<div class="grid" id="grid"></div>
+<p class="note">Fotos provisórias, preços e tamanhos editáveis no bloco CONFIG no início do script.</p>
+</div></section>
+
+<div class="stripes"><div class="panel rv"><span class="eyebrow">Como funciona</span><h2 style="margin-top:8px">Sua <em>encomenda</em></h2>
+<div class="steps"><div><b>Escolha</b>Selecione os doces e as quantidades</div><div><b>Combine</b>Informe a data e observações</div><div><b>Envie</b>O pedido segue organizado para o WhatsApp</div></div></div></div>
+
+<section id="sobre"><div class="wrap about">
+<div class="rv"><span class="eyebrow">Sobre</span><h2 style="margin:6px 0 16px">A <em>Doce Urban</em></h2>
+<p>A Doce Urban é uma confeitaria artesanal que une o acolhimento dos doces caseiros a um olhar contemporâneo. Gostamos de sabores bem definidos, apresentação cuidada e de fazer parte de momentos simples que merecem ser lembrados.</p>
+<p>Edite este texto com a história real da marca.</p></div>
+<div class="ph rv" style="--c:#f7c6d0;aspect-ratio:1/1"><svg viewBox="0 0 100 100"><g fill="none" stroke="#b3122a" stroke-width="1"><rect x="25" y="50" width="50" height="28" rx="4"/><rect x="33" y="34" width="34" height="16" rx="4"/><path d="M50 34v-8M45 28h10"/></g></svg><small style="color:#fff">Ilustração provisória</small></div>
+</div></section>
+
+<section class="order" id="encomendas"><div class="wrap">
+<span class="eyebrow" style="color:var(--wine)">Encomendas</span><h2>Monte seu <em>pedido</em></h2>
+<div class="order-grid">
+<div class="box"><h3>Seu carrinho</h3><div id="lines"></div><div class="line" style="border:0"><b>Subtotal</b><b id="sub">—</b></div><p class="note" id="subnote"></p></div>
+<div class="box"><h3>Detalhes</h3>
+<label for="nm">Seu nome</label><input id="nm" autocomplete="name">
+<label for="dt">Data desejada</label><input id="dt" type="date">
+<label for="ob">Observações</label><textarea id="ob" rows="3" placeholder="Alergias, embalagem, retirada ou entrega…"></textarea>
+<p class="err" id="err" role="alert"></p>
+<button class="btn" id="send" style="width:100%">Enviar pedido pelo WhatsApp</button></div>
+</div></div></section>
+
+<section><div class="wrap"><span class="eyebrow">Depoimentos</span><h2>Quem <em>provou</em></h2>
+<div class="quotes">
+<blockquote>“Depoimento de cliente aqui.”<cite>Nome da cliente</cite></blockquote>
+<blockquote>“Substitua por um depoimento real.”<cite>Nome da cliente</cite></blockquote>
+<blockquote>“Mais um depoimento real.”<cite>Nome da cliente</cite></blockquote></div>
+<p style="margin-top:28px"><a class="btn ghost" id="ig" target="_blank" rel="noopener">Ver o Instagram @doceurban.co</a></p></div></section>
+
+<section id="contato" style="padding-top:20px"><div class="wrap"><span class="eyebrow">Contato</span><h2>Vamos <em>conversar</em></h2>
+<div class="contact"><div><b>Atendimento</b><br><span id="hrs"></span></div><div><b>Localização</b><br><span id="loc"></span></div><div><a class="btn" id="wa2" target="_blank" rel="noopener">Falar no WhatsApp</a></div></div></div></section>
+</main>
+
+<footer><div class="wrap"><div class="logo">Doce Urban</div><p>Pequenos momentos, grandes sabores.</p><p>© <span id="yr"></span> Doce Urban · @doceurban.co</p></div></footer>
+<a class="wa" id="wa3" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+
+<dialog id="dlg"><div id="dbody"></div></dialog>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
