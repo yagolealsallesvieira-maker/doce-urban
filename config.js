@@ -1,9 +1,9 @@
 // ===== CONFIG: edite aqui =====
 const CONFIG={
-  whatsapp:"",            // ex.: "5518999999999" (DDI+DDD+número)
-  instagram:"doceurban.co",
-  horarios:"Defina os horários de atendimento",
-  local:"Defina a localização",
+  whatsapp:"",            // ex.: "+55 (18) 99697-6626" (DDI+DDD+número)
+  instagram:"doceurban.br",
+  horarios:"Definir os horários de atendimento",
+  local:"Definir a localização",
   categorias:{pote:"Bolos no pote",trufa:"Trufas e docinhos",bolo:"Bolos e sobremesas"},
   cores:{pote:"#b3122a",trufa:"#8a1230",bolo:"#e58a9d"},
   // price: número (ex.: 12.5) ou null. sizes: [{n:"Pequeno",price:null}]
