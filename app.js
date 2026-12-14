@@ -1,7 +1,13 @@
 const $=s=>document.querySelector(s),brl=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 let cat="all",cart=[];
 const P=id=>CONFIG.produtos.find(p=>p.id===id);
-function ph(p,label=true){const c=CONFIG.cores[p.cat];return `<div class="ph" style="--c:${c}"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice"><circle cx="50" cy="52" r="26" fill="#fff4e6" opacity=".9"/><circle cx="50" cy="52" r="15" fill="${c}"/><circle cx="62" cy="30" r="5" fill="#f7c6d0"/></svg>${label?"<small>foto provisória</small>":""}</div>`}
+function ph(p,label=true){
+  if(p.img){
+    return `<div class="ph"><img src="${p.img}" alt="${p.name}" loading="lazy"></div>`;
+  }
+  const c=CONFIG.cores[p.cat];
+  return `<div class="ph" style="--c:${c}"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice"><circle cx="50" cy="52" r="26" fill="#fff4e6" opacity=".9"/><circle cx="50" cy="52" r="15" fill="${c}"/><circle cx="62" cy="30" r="5" fill="#f7c6d0"/></svg>${label?"<small>foto provisória</small>":""}</div>`;
+}
 function priceOf(p,s){const sz=p.sizes.find(x=>x.n===s);return sz?sz.price:p.price}
 function pTxt(p){const v=p.sizes.length?p.sizes.map(s=>s.price).filter(x=>x!=null)[0]:p.price;return v!=null?(p.sizes.length?"a partir de ":"")+brl(v):"Preço a definir"}
 function render(){
