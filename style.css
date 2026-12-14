@@ -78,3 +78,9 @@ dialog .in{padding:22px}
 .rv{opacity:0;transform:translateY(24px);transition:.8s}
 .rv.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.ph img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
